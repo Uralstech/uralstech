@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Udayshankar Ravikumar&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 167, Total Commits  : 2173, Total PRs: 120, Merged PRs Percentage: 98.33, Total Issues: 28</desc>
+        <desc id="descId">Total Stars Earned: 167, Total Commits  : 2175, Total PRs: 120, Merged PRs Percentage: 98.33, Total Issues: 28</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 79.45390830692149;
+        stroke-dashoffset: 79.44104048949866;
       }
     }
   
