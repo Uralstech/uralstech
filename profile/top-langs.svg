@@ -145,7 +145,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="246.57"
+          width="246.58"
           height="8"
           fill="#7355dd"
         />
@@ -153,9 +153,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="246.57"
+          x="246.58"
           y="0"
-          width="40.85"
+          width="40.84"
           height="8"
           fill="#3572A5"
         />
@@ -175,7 +175,7 @@
           data-testid="lang-progress"
           x="295.04"
           y="0"
-          width="16.53"
+          width="16.52"
           height="8"
           fill="#A97BFF"
         />
@@ -183,9 +183,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="301.57"
+          x="301.56"
           y="0"
-          width="16.22"
+          width="16.21"
           height="8"
           fill="#438eff"
         />
@@ -193,7 +193,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="307.79"
+          x="307.77"
           y="0"
           width="12.21"
           height="8"
@@ -227,14 +227,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#A97BFF" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Kotlin 2.11%
+        Kotlin 2.10%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#438eff" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Objective-C 2.01%
+        Objective-C 2.00%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
